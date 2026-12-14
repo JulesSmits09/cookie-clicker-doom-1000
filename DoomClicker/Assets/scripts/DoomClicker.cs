@@ -1,16 +1,15 @@
+using TMPro;
+using Unity.VisualScripting.ReorderableList;
 using UnityEngine;
 
 public class DoomClicker : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public TMP_Text ClickCounter;
+    public int score = 0;
 
-    // Update is called once per frame
-    void Update()
+    public void clicked()
     {
-        
+        score ++;
+        ClickCounter.text = $"{score}";
     }
 }
